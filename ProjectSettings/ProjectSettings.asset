@@ -1,0 +1,10 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+PlayerSettings:
+  productName: BalloonDog
+  companyName: DefaultCompany
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  fullscreenMode: 1
+  apiCompatibilityLevelPerPlatform: 
+    standalone: 4
